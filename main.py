@@ -5,7 +5,7 @@ from pydantic import BaseModel
 import joblib
 import numpy as np
 
-model  = joblib.load("model/iris_model.pkl")
+model  = joblib.load("iris_model.pkl")
 
 #ASGI Application 
 app =FastAPI()
